@@ -16,6 +16,7 @@
 
 /duplicity/duplicity_backup.sh
 /duplicity/rclone*.json
+/duplicity/duplicity-backup.log
 /host
 
 /cloudflare/.env
